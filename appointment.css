@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+}
+.appoint-section{
+    background-image: linear-gradient(
+        to bottom,
+        rgba(83, 46, 52, 0.5),
+        rgba(235, 186, 113, 0.5)
+      ),url(images.jpeg);
+    background-size: cover;
+    height: 800px;
+
+}
+
+.appointment{
+    width: 100%;
+    position: absolute;
+    top:50%;
+    transform: translate(-1%);
+    text-align:center;
+    color: rgb(5, 0, 0);
+}

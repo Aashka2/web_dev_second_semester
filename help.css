@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+}
+.help-section{
+    background-image: linear-gradient(
+        to bottom,
+        rgba(207, 131, 209, 0.5),
+        rgba(146, 227, 241, 0.5)
+      ),url(helpline.jpg);
+    background-size: cover;
+    height: 800px;
+
+}
+.number{
+    width: 100%;
+    position: absolute;
+    top:50%;
+    transform: translate(-1%);
+    text-align:center;
+    color: rgb(46, 6, 51);
+}
